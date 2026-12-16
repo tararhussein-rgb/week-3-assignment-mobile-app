@@ -1,7 +1,7 @@
 # Community Hub – Flutter Application
 
 ## Project Description
-Community Hub is a Flutter mobile application designed to help community members discover local businesses and services. The application displays business listings with their names, categories, descriptions, locations, contact information, and category-specific icons.
+Community Hub is a Flutter application designed to help community members discover local businesses and services. It displays business names, categories, descriptions, locations, contact information, and category icons.
 
 ## Flutter Concepts Used
 - MaterialApp and Scaffold
@@ -13,10 +13,11 @@ Community Hub is a Flutter mobile application designed to help community members
 - Text Styling and Colors
 - BoxDecoration
 - Icons
-- Null Safety and Optional Values
+- Null Safety
 
 ## Screenshots
-Screenshots of the running Community Hub application will be added here.
+
+![Community Hub Home Screen](screenshots/community_hub_home.png)
 
 ## Challenges Encountered
 - Configuring the Flutter SDK.
@@ -30,4 +31,4 @@ Screenshots of the running Community Hub application will be added here.
 - How to display multiple business listings.
 - How to create reusable widgets.
 - How to apply null safety.
-- How to use Git and GitHub for project submission.
+- How to use Git and GitHub.
